@@ -1,3 +1,14 @@
+***
+**This wiki is for documentation of knowledge about Git.**
+
+**This includes:**
+* what Git is
+* basic structure and terminologies of Git
+* useful commands of it that are needed frequently
+* useful resources for further references
+***
+
+
 # Say Hi to Git!
 
 **Version control systems (VCS)** are the tools that are commonly used in software engineering. The terms **version control**, which is a component of software configuration management refers to a class of systems that are used for managing and tracking changes to computer programs, documents or any other collection of files.
