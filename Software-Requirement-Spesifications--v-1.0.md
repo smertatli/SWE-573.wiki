@@ -13,6 +13,7 @@ This web application will collect data from Twitter for certain specified keywor
 ### 3.1 Functional Requirements
 **3.1. Login**
 3.1.1. The system should display the homepage when user visits the service link
+
 3.1.2. The system should allow user to enter his/her credentials
 3.1.3. The system should allow user to click login button
 3.1.4. The system should validate the credentials
