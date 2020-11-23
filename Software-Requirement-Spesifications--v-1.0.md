@@ -64,36 +64,39 @@ This section describes the meaning of the terms relevant to and used in this app
 **3.1.1.4** A member shall be able to delete his/her account.  
 **3.1.1.5** The system should have a Super User with certain credentials, so that Super User can see all the accounts in the system, and alter them or delete them.  
 
-**3.1.2. User Panel**  
+
+**3.1.2. Report Management**  
 **3.1.2.1.** The system should display a selectable list of previous report with its name, creation date and status if user has any.  
 **3.1.2.2.** The user shall be able to create a new report.  
 **3.1.2.3.** The user shall be able to open his/her past reports.  
 **3.1.2.4.** The user shall be able to alter his/her past reports.  
 **3.1.2.5.** The user shall be able to save a report he/she has changed.  
 **3.1.2.6.** The user shall be able to delete his/her past reports.  
-
-
-**3.1.3. Report Management**  
-**3.1.3.1.** The system should allow the user to specify keyword(s) to track.  
-**3.1.3.2.** The system should allow the user to specify the time window to track the keywords.  
-**3.1.3.3.** The system should allow the user to trigger the tracking process.  
-**3.1.3.7.** The system should send an email about appropriate status message to user.
+**3.1.2.7.** The user shall be able to select desired analysis to include in the report.
 
 
 **3.1.4. Data Collection Management**
+**3.1.2.7.** The system should allow the user to specify keyword(s) to track.  
+**3.1.2.8.** The system should allow the user to specify the time window to track the keywords.  
+**3.1.2.9.** The system should allow the user to trigger the tracking process.  
+**3.1.2.10.** The system should send an email about appropriate status message to user.
 **3.1.4.1.** The system should start collecting relevant data when a report is started by the user.
 **3.1.4.1.** The system should save the data collected from Twitter to a temporary directory.
 **3.1.3.4.** The system should continue to keep collecting the data even if the user logs out or close the report unless he/she deliberately cancel the process.  
 **3.1.3.5.** The system should allow the user to cancel collecting process.  
-**3.1.3.6.** The system should notify the user via prompt screen when the collection period is ended with appropriate result message. 
+**3.1.3.6.** The system should notify the user via prompt screen when the collection period is over with appropriate result message. 
 **3.1.3.8.** The system should halt the collecting process automatically if it cannot collect any data for x hours.  
-**3.1.3.9.** The system should display the status when the collection period is over.  
-**3.4. Data Management**
+**3.1.3.9.** The system should display the status when the collection period is over. 
+ 
+**3.1.4. Text Processing**
 
-3.4.1. The system should allow the user to save the collected data to the database
-
-3.4.2. The system should allow the user to retrieve the data from database
-
+**3.1.4.1.** The system should allow user to specify tokenization options. 
+**3.1.4.2.** The system should allow user to specify stop word removal choice.  
+**3.1.4.3.** The system should allow user to upload a text file which includes custom stop words line by line. 
+**3.1.4.4.** The system should proceed with the default stop word list if user does not upload a customer list and the stop word removal option is activated.  
+**3.1.4.5.** The system should allow user to specify stemming choice.
+**3.1.4.5.** The system should allow user to specify lemmatization choice.
+**3.1.4.5.** The system should allow user to specify POS(part of speech) Tagging choice.
 
 **3.5. Data Analysis**
 
