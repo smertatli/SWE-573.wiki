@@ -60,7 +60,7 @@ This section describes the meaning of the terms relevant to and used in this app
 **3.1.1.1** A user shall be able to register him/herself to the system by providing a valid email address and password.
 
 -A valid email address is the one which is in the format of a standard email address and has not already in use by another user.
-
+1. > > d
 -A valid password is the one which has minimum 6 characters.
 
 **3.1.1.2** A member shall be able to login to the system by providing his/her credentials.
