@@ -2,11 +2,19 @@
 
 ## 1. Introduction
 
-The purpose of this project is to develop a web application that collects information from Twitter about specified keywords for Turkish or English languages on specified time window, and analyzes the data collected in a desired way so that it shows the trends, entities, connections, semantics, and other desired analysis and data visualizations.
+The purpose of this project is to develop a web application that collects information from Twitter about specified keywords for English language on specified time window, and analyzes the data collected in a desired way so that it shows the trends, entities, connections, semantics, and other desired analysis and data visualizations. All kind of analysis will be elaborated in the following sections.
 
 ## 2. Product Scope
 
 This web application will collect data from Twitter for certain specified keywords and will interpret the data by visualizing it, defining entities, relationship between entities, summarizing the trends, and outputs other desired visualization and analysis. By using this product, the client will be able to have access to the current trends about the subject(s) it is interested in, and will be able to use the results and outcomes of the product in its marketing activities and campaigns. By doing so, the client will have a better targeting strategies for relevant audience, and monitors the results of their marketing and/or PR activities.
+
+## 3. Intended Audience
+This application will be mainly designed for non-technical end-users to perform social media tracking and analysis. This documentation serves both as a general description and capabilities of the system to be developed, and as a technical overview for the software developers and engineers.
+
+## 4. Glossary
+This section describes the meaning of the terms relevant to and used in this application. 
+### 4.1 Terms Related to System
+
 
 ## 3. System Requirements
 
