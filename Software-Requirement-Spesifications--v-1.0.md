@@ -65,17 +65,18 @@ This section describes the meaning of the terms relevant to and used in this app
 **3.1.1.5** The system should have a Super User with certain credentials, so that Super User can see all the accounts in the system, and alter them or delete them.  
 
 
-**3.1.2. Report Management**  
+**3.1.2. Report Module**  
 **3.1.2.1.** The system should display a selectable list of previous report with its name, creation date and status if user has any.  
 **3.1.2.2.** The user shall be able to create a new report.  
 **3.1.2.3.** The user shall be able to open his/her past reports.  
 **3.1.2.4.** The user shall be able to alter his/her past reports.  
 **3.1.2.5.** The user shall be able to save a report he/she has changed.  
 **3.1.2.6.** The user shall be able to delete his/her past reports.  
-**3.1.2.7.** The user shall be able to select desired analysis to include in the report.
+**3.1.2.7.** The user shall be able to select desired analysis to include in the report.  
+**3.1.2.7.** The user shall be able to export a report in pdf format.  
 
 
-**3.1.3. Data Collection Management**  
+**3.1.3. Data Collection**  
 **3.1.3.1.** The system should allow the user to specify keyword(s) to track.  
 **3.1.3.2.** The system should allow the user to specify the time window to track the keywords.  
 **3.1.3.3.** The system should allow the user to trigger the tracking process.  
@@ -87,7 +88,12 @@ This section describes the meaning of the terms relevant to and used in this app
 **3.1.3.9.** The system should notify the user via prompt screen when the collection period is over with appropriate result message.  
 **3.1.3.10.** The system should halt the collecting process automatically if it cannot collect any data for x hours.  
 **3.1.3.11.** The system should display the status when the collection period is over.  
- 
+**3.1.3.12.** The system should be able to connect Twitter via API
+**3.1.3.13.** The system should translate the user preferences to appropriate format so that Twitter API can understand.  
+**3.1.3.14.** The system should return an error message if there is a problem with API.  
+**3.1.3.15.** The system should halt the connection after collection is successful or time limit is reached.  
+
+
 **3.1.4. Text Processing**  
 **3.1.4.1.** The system should allow user to specify tokenization preference.  
 **3.1.4.2.** The system should allow user to specify stop word removal preference.  
@@ -107,24 +113,16 @@ This section describes the meaning of the terms relevant to and used in this app
 **3.1.5.4.** The system should be able to display recognized entities to user.  
 **3.1.5.5.** The user shall be able to select desired entities to proceed with the analysis. 
 
-**3.1.6. Graph Network Module**  
-**3.1.6.1.** The system should establish a connection to TagMe API of SoBigData project.  
+**3.1.6. Graph Network**  
+**3.1.6.1.** The system should produce graph networks for entities, words and ngrams.  
+**3.1.6.1.** The system should produce centrality, betweenness, and clustering coefficients for entities, words and ngrams.
 
-**3.5. Data Analysis**
-
-3.5.1. The system should allow the user to specify the type of the report
-
-3.5.2. The system should allow the user to select the desired visualization techniques
-
-3.5.3. The system should allow the user to delete a visualization
+**3.1.7. Data Analysis**  
+**3.1.7.1.** The user shall be able to visualize count trends for certain words, entities, and phrases.  
+**3.1.7.1.** The user shall be able to visualize top n most frequent words.  
+**3.1.7.1.** The user shall be able to visualize top n co-occurring word pairs up to 5 words.  
+**3.1.7.1.** The user shall be able to create a word cloud with specified entities, words, or phrases.  
 
 
-**3.6 Twitter API**
 
-3.6.1. The system should be able to connect Twitter via API
 
-3.6.2. The system should translate the user preferences to appropriate format so that Twitter API can understand
-
-3.6.3. The system should return an error message if there is a problem with API
-
-3.6.4. The system should halt the connection after collection is successful or time limit is reached
