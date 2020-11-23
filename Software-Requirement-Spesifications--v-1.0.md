@@ -1,5 +1,3 @@
-# Software Requirements Specifications
-
 ## 1. Introduction
 
 The purpose of this project is to develop a web application that collects information from Twitter about specified keywords for English language on specified time window, and analyzes the data collected in a desired way so that it shows the trends, entities, connections, semantics, and other desired analysis and data visualizations. All kind of analysis will be elaborated in the following sections.
