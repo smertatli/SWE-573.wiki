@@ -57,18 +57,18 @@ This section describes the meaning of the terms relevant to and used in this app
 # 3.1 Functional Requirements
 **3.1.1 Account Management**
 
-3.1.1.1 A user shall be able to register him/herself to the system by providing a valid email address and password.
+**3.1.1.1** A user shall be able to register him/herself to the system by providing a valid email address and password.
 
 -A valid email address is the one which is in the format of a standard email address and has not already in use by another user.
 
 -A valid password is the one which has minimum 6 characters.
 
-3.1.1.2 A member shall be able to login to the system by providing his/her credentials.
+**3.1.1.2** A member shall be able to login to the system by providing his/her credentials.
 
-3.1.1.3 A member shall be able to reset his/her password.
+**3.1.1.3 **A member shall be able to reset his/her password.
 
-3.1.1.4 A member shall be able to delete his/her account.
-3.1.1.5 The system should have a Super User with certain credentials, so that Super User can see all the accounts in the system, and alter them or delete them.
+**3.1.1.4** A member shall be able to delete his/her account.
+**3.1.1.5** The system should have a Super User with certain credentials, so that Super User can see all the accounts in the system, and alter them or delete them.
 
 **3.2. Report Management**
 
