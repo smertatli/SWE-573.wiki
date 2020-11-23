@@ -65,23 +65,15 @@ This section describes the meaning of the terms relevant to and used in this app
 **3.1.1.4** A member shall be able to delete his/her account.  
 **3.1.1.5** The system should have a Super User with certain credentials, so that Super User can see all the accounts in the system, and alter them or delete them.  
 
-**3.2. Report Management**
+**3.1.2. User Panel**
 
-3.2.1. The system should display all the saved report of the user if any
+**3.1.2.1.** The system should display a selectable list of previous report with its name, creation date and status if user has any.  
+**3.1.2.2.** The user shall be able to create a new report.  
+**3.1.2.3.** The user shall be able to open his/her past reports.  
+**3.1.2.4.** The user shall be able to alter his/her past reports.  
+**3.1.2.5.** The user shall be able to save a report he/she has changed.  
+**3.1.2.6.** The user shall be able to delete his/her past reports.  
 
-3.2.2. The system should allow the user to select a report
-
-3.2.3. The system should allow the user to open a report
-
-3.2.4. The system should allow the user to close the report
-
-3.2.5. The system should allow the user to change a report
-
-3.2.6. The system should allow the user to save the report
-
-3.2.7. The system should allow the user to delete a report
-
-3.2.8. The system should allow the user to create a new report
 
 **3.3. Tracking Management**
 
