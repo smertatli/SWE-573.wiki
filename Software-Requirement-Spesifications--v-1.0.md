@@ -65,7 +65,7 @@ This section describes the meaning of the terms relevant to and used in this app
 
 **3.1.1.2** A member shall be able to login to the system by providing his/her credentials.
 
-**3.1.1.3 **A member shall be able to reset his/her password.
+**3.1.1.3** A member shall be able to reset his/her password.
 
 **3.1.1.4** A member shall be able to delete his/her account.
 **3.1.1.5** The system should have a Super User with certain credentials, so that Super User can see all the accounts in the system, and alter them or delete them.
