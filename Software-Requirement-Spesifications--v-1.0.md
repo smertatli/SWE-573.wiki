@@ -15,42 +15,44 @@ This application will be mainly designed for non-technical end-users to perform 
 This section describes the meaning of the terms relevant to and used in this application. 
 
 ### 4.1 System Components
-User: All register members of the system will be defined as User. A User will have the following properties: username, password, user_type, 
- and email.
-Report: It is an object every user can create, save, and delete in the system.
-Tracking: 
-Visual: 
+* User: All register members of the system will be defined as User. A User will have the following properties: username, password, user_type, 
+*  and email.
+* Report: It is an object every user can create, save, and delete in the system.
+* Tracking: 
+* Visual: 
 
 ### 4.2 Twitter API
-API:
-Tweet:
-Text: 
+* API:
+* Tweet:
+* Text: 
 
 ### 4.3 Text Analytics 
-NLP:
-Token:
-Tokenizer:
-Stemming:
-Stemmer:
-Stop Words:
-Entity:
-n-gram:
-Concurrence:
+* NLP:
+* Token:
+* Tokenizer:
+* Stemming:
+* Stemmer:
+* Stop Words:
+* Entity:
+* n-gram:
+* Concurrence:
 
 ### 4.4 Social Network Analysis
-SNA: 
-Centrality:
-Clustering Coefficient:
-Centrality: 
+* SNA: 
+* Centrality:
+* Clustering Coefficient:
+* Centrality: 
 
 ### 4.3 Helpers
-TagMe: 
-Django: 
-Docker: 
-networkx: 
-nltk: 
-matplotlib: 
-SNA:
+* TagMe: 
+* Django: 
+* Docker: 
+* networkx: 
+* nltk: 
+* matplotlib: 
+* SNA:
+* Wikidata:
+* SPARQL: 
 
 ## 3. System Requirements
 
