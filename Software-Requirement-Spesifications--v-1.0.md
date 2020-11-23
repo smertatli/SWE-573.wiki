@@ -75,7 +75,7 @@ This section describes the meaning of the terms relevant to and used in this app
 **3.1.2.7.** The user shall be able to select desired analysis to include in the report.
 
 
-**3.1.3. Data Collection Management**
+**3.1.3. Data Collection Management**  
 **3.1.3.1.** The system should allow the user to specify keyword(s) to track.  
 **3.1.3.2.** The system should allow the user to specify the time window to track the keywords.  
 **3.1.3.3.** The system should allow the user to trigger the tracking process.  
