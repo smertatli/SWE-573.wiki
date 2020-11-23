@@ -89,16 +89,26 @@ This section describes the meaning of the terms relevant to and used in this app
 **3.1.3.11.** The system should display the status when the collection period is over.  
  
 **3.1.4. Text Processing**  
-**3.1.4.1.** The system should allow user to specify tokenization options.  
-**3.1.4.2.** The system should allow user to specify stop word removal choice.  
+**3.1.4.1.** The system should allow user to specify tokenization preference.  
+**3.1.4.2.** The system should allow user to specify stop word removal preference.  
 **3.1.4.3.** The system should allow user to upload a text file which includes custom stop words line by line.  
 **3.1.4.4.** The system should proceed with the default stop word list if user does not upload a customer list and the stop word removal option is activated.  
-**3.1.4.5.** The system should allow user to specify stemming choice.  
-**3.1.4.6.** The system should allow user to specify lemmatization choice.  
-**3.1.4.7.** The system should allow user to specify POS(part of speech) Tagging choice.  
-**3.1.4.8.** The system should allow user to specify Named Entity Recognition (NER) choice.  
-**3.1.4.9.** The system should allow user to specify Chunking (shallow parsing) choice.  
+**3.1.4.5.** The system should allow user to specify stemming preference.  
+**3.1.4.6.** The system should allow user to specify lemmatization preference.  
+**3.1.4.7.** The system should allow user to specify POS(part of speech) Tagging preference.  
+**3.1.4.8.** The system should allow user to specify Named Entity Recognition (NER) preference.  
+**3.1.4.9.** The system should allow user to specify Chunking (shallow parsing) preference.  
+**3.1.4.10.** The system should allow user to specify Term Frequency-Inverse Document Frequency preference.  
 
+**3.1.5. Named Entity Recognition**  
+**3.1.5.1.** The system should establish a connection to TagMe API of SoBigData project.  
+**3.1.5.2.** The system should send processed tweets to TagMe API and get the entity predictions with their confidence levels.  
+**3.1.5.3.** The user shall be able to define a custom threshold for entity confidence level so that the system will ignore the ones with scores less than specified threshold.  
+**3.1.5.4.** The system should be able to display recognized entities to user.  
+**3.1.5.5.** The user shall be able to select desired entities to proceed with the analysis. 
+
+**3.1.6. Graph Network Module**  
+**3.1.6.1.** The system should establish a connection to TagMe API of SoBigData project.  
 
 **3.5. Data Analysis**
 
