@@ -79,14 +79,14 @@ This section describes the meaning of the terms relevant to and used in this app
 **3.1.2.7.** The system should allow the user to specify keyword(s) to track.  
 **3.1.2.8.** The system should allow the user to specify the time window to track the keywords.  
 **3.1.2.9.** The system should allow the user to trigger the tracking process.  
-**3.1.2.10.** The system should send an email about appropriate status message to user.
-**3.1.4.1.** The system should start collecting relevant data when a report is started by the user.
-**3.1.4.1.** The system should save the data collected from Twitter to a temporary directory.
-**3.1.3.4.** The system should continue to keep collecting the data even if the user logs out or close the report unless he/she deliberately cancel the process.  
+**3.1.2.10.** The system should send an email about appropriate status message to user.  
+**3.1.4.1.** The system should start collecting relevant data when a report is started by the user.  
+**3.1.4.1.** The system should save the data collected from Twitter to a temporary directory.  
+**3.1.3.4.** The system should continue to keep collecting the data even if the user logs out or close the report unless he/she deliberately cancel the process.   
 **3.1.3.5.** The system should allow the user to cancel collecting process.  
-**3.1.3.6.** The system should notify the user via prompt screen when the collection period is over with appropriate result message. 
+**3.1.3.6.** The system should notify the user via prompt screen when the collection period is over with appropriate result message.  
 **3.1.3.8.** The system should halt the collecting process automatically if it cannot collect any data for x hours.  
-**3.1.3.9.** The system should display the status when the collection period is over. 
+**3.1.3.9.** The system should display the status when the collection period is over.  
  
 **3.1.4. Text Processing**
 
