@@ -92,11 +92,13 @@ This section describes the meaning of the terms relevant to and used in this app
 
 **3.1.4.1.** The system should allow user to specify tokenization options. 
 **3.1.4.2.** The system should allow user to specify stop word removal choice.  
-**3.1.4.3.** The system should allow user to upload a text file which includes custom stop words line by line. 
+**3.1.4.3.** The system should allow user to upload a text file which includes custom stop words line by line.  
 **3.1.4.4.** The system should proceed with the default stop word list if user does not upload a customer list and the stop word removal option is activated.  
-**3.1.4.5.** The system should allow user to specify stemming choice.
-**3.1.4.5.** The system should allow user to specify lemmatization choice.
-**3.1.4.5.** The system should allow user to specify POS(part of speech) Tagging choice.
+**3.1.4.5.** The system should allow user to specify stemming choice.  
+**3.1.4.5.** The system should allow user to specify lemmatization choice.  
+**3.1.4.5.** The system should allow user to specify POS(part of speech) Tagging choice.  
+**3.1.4.5.** The system should allow user to specify Named Entity Recognition (NER) choice.  
+**3.1.4.5.** The system should allow user to specify Chunking (shallow parsing) choice.  
 
 **3.5. Data Analysis**
 
