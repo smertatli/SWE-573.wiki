@@ -1,15 +1,15 @@
-## 1. Introduction
+# 1. Introduction
 
 The purpose of this project is to develop a web application that collects information from Twitter about specified keywords for English language on specified time window, and analyzes the data collected in a desired way so that it shows the trends, entities, connections, semantics, and other desired analysis and data visualizations. All kind of analysis will be elaborated in the following sections.
 
-## 2. Product Scope
+# 2. Product Scope
 
 This web application will collect data from Twitter for certain specified keywords and will interpret the data by visualizing it, defining entities, relationship between entities, summarizing the trends, and outputs other desired visualization and analysis. By using this product, the client will be able to have access to the current trends about the subject(s) it is interested in, and will be able to use the results and outcomes of the product in its marketing activities and campaigns. By doing so, the client will have a better targeting strategies for relevant audience, and monitors the results of their marketing and/or PR activities.
 
-## 3. Intended Audience
+# 3. Intended Audience
 This application will be mainly designed for non-technical end-users to perform social media tracking and analysis. This documentation serves both as a general description and capabilities of the system to be developed, and as a technical overview for the software developers and engineers.
 
-## 4. Glossary
+# 4. Glossary
 This section describes the meaning of the terms relevant to and used in this application. 
 
 ### 4.1 System Components
@@ -27,9 +27,9 @@ This section describes the meaning of the terms relevant to and used in this app
 **NLP:** Natural language processing (NLP) is a subfield of linguistics, computer science, and artificial intelligence concerned with the interactions between computers and human language, in particular how to program computers to process and analyze large amounts of natural language data.  
 **Token:** Is a string of contiguous characters between two spaces, or between a space and punctuation marks.  
 **Tokenizer:** receives a stream of characters, breaks it up into individual tokens (usually individual words), and outputs a stream of tokens.  
-**Stemming:** Is the process of producing morphological variants of a root/base word. 
+**Stemming:** Is the process of producing morphological variants of a root/base word.  
 **Stemmer:** Stemming programs are commonly referred to as stemming algorithms or stemmers.  
-**Lemmatization:** Unlike Stemming, reduces the inflected words properly ensuring that the root word belongs to the language. 
+**Lemmatization:** Unlike Stemming, reduces the inflected words properly ensuring that the root word belongs to the language.  
 **Lemma:** In Lemmatization root word is called Lemma. A lemma (plural lemmas or lemmata) is the canonical form, dictionary form, or citation form of a set of words.  
 **Stop Words:** Are the words in any language which does not add much meaning to a sentence and can safely be ignored.   
 **Entity:** Can be any word or series of words that consistently refers to the same thing.  
@@ -46,15 +46,17 @@ Edge: An edge, a set of two elements, is described as a line linking two nodes.
 **Clustering Coefficient:**
 
 ### 4.5 Helpers
-* TagMe: 
-* Django: 
-* Docker: 
-* networkx: 
-* nltk: 
-* matplotlib: 
-* SNA:
-* Wikidata:
-* SPARQL: 
+**TagMe:** Is a powerful tool that identifies on-the-fly meaningful substrings (called "spots") in an unstructured text and link each of them to a pertinent Wikipedia page in an efficient and effective way.  
+**Django:** Is a high-level Python Web framework that encourages rapid development and clean, pragmatic design.  
+**Docker:** Is a set of platform as a service (PaaS) products that use OS-level virtualization to deliver software in packages called containers.  
+**networkx:** A Python package for the creation, manipulation, and study of the structure, dynamics, and functions of complex networks.  
+**nltk:** A leading platform for building Python programs to work with human language data.  
+**matplotlib:** A comprehensive library for creating static, animated, and interactive visualizations in Python.  
+**Plotly:** Is an interactive, open-source, and browser-based graphing library for Python.  
+**Seaborn:** A Python data visualization library based on matplotlib. It provides a high-level interface for drawing attractive and informative statistical graphics.  
+**Wikidata:** A free and open knowledge base that can be read and edited by both humans and machines.  
+**SPARQL:** An RDF query language—that is, a semantic query language for databases—able to retrieve and manipulate data stored in Resource Description Framework (RDF) format.  
+**Resource Description Framework (RDF):** is a standard model for data interchange on the Web.  
 
 # 5. System Requirements
 
