@@ -13,33 +13,37 @@ This application will be mainly designed for non-technical end-users to perform 
 This section describes the meaning of the terms relevant to and used in this application. 
 
 ### 4.1 System Components
-* User: All register members of the system will be defined as User. A User will have the following properties: username, password, user_type, 
-*  and email.
-* Report: It is an object every user can create, save, and delete in the system.
-* Tracking: 
-* Visual: 
+**User**: All register members of the system will be defined as User. A User will have the following properties: username, password, user_type, and email.  
+**Report**: It is an object every user can create, save, and delete in the system.  
+**Track**: It is an object every user can create and trigger to initiate data collection process.  
+**Graph**: It is an object every user can create and modify to visualize intended analysis.
 
 ### 4.2 Twitter API
-* API:
-* Tweet:
-* Text: 
+**API**: An application programming interface (API) is a computing interface that defines interactions between multiple software intermediaries.  
+**Tweet**: It is a post made on the social media application Twitter.  
+**Text**: It is the main component of a Tweet that conveys the main message of it.  
 
 ### 4.3 Text Analytics 
-* NLP:
-* Token:
-* Tokenizer:
-* Stemming:
-* Stemmer:
-* Stop Words:
-* Entity:
-* n-gram:
-* Concurrence:
+**NLP:** Natural language processing (NLP) is a subfield of linguistics, computer science, and artificial intelligence concerned with the interactions between computers and human language, in particular how to program computers to process and analyze large amounts of natural language data.  
+**Token:** Is a string of contiguous characters between two spaces, or between a space and punctuation marks.  
+**Tokenizer:** receives a stream of characters, breaks it up into individual tokens (usually individual words), and outputs a stream of tokens.  
+**Stemming:** Is the process of producing morphological variants of a root/base word. 
+**Stemmer:** Stemming programs are commonly referred to as stemming algorithms or stemmers.  
+**Lemmatization:** Unlike Stemming, reduces the inflected words properly ensuring that the root word belongs to the language. 
+**Lemma:** In Lemmatization root word is called Lemma. A lemma (plural lemmas or lemmata) is the canonical form, dictionary form, or citation form of a set of words.  
+**Stop Words:** Are the words in any language which does not add much meaning to a sentence and can safely be ignored.   
+**Entity:** Can be any word or series of words that consistently refers to the same thing.  
+**n-gram:** In the fields of computational linguistics and probability, an n-gram is a contiguous sequence of n items from a given sample of text or speech. The items can be phonemes, syllables, letters, words or base pairs according to the application.  
+**NER:** Named entity recognition (NER) — sometimes referred to as entity chunking, extraction, or identification — is the task of identifying and categorizing key information (entities) in text. An entity can be any word or series of words that consistently refers to the same thing.  
 
 ### 4.4 Social Network Analysis
-* SNA: 
-* Centrality:
-* Clustering Coefficient:
-* Centrality: 
+**SNA:** Social network analysis (SNA) is the process of investigating social structures through the use of networks and graph theory. It characterizes networked structures in terms of nodes (individual actors, people, or things within the network) and the ties, edges, or links (relationships or interactions) that connect them.  
+Node: Nodes or vertices are the units that are related to each other.  
+Edge: An edge, a set of two elements, is described as a line linking two nodes.  
+**Degree Centrality:** Degree centrality assigns an importance score based simply on the number of links held by each node.  
+**Betweenness Centrality:** Betweenness centrality measures the number of times a node lies on the shortest path between other nodes.  
+**Closeness centrality:** Closeness centrality scores each node based on their ‘closeness’ to all other nodes in the network.  
+**Clustering Coefficient:**
 
 ### 4.3 Helpers
 * TagMe: 
@@ -52,9 +56,9 @@ This section describes the meaning of the terms relevant to and used in this app
 * Wikidata:
 * SPARQL: 
 
-## 3. System Requirements
+# 3. System Requirements
 
-# 3.1 Functional Requirements
+## 3.1 Functional Requirements
 **3.1.1 Account Management**  
 **3.1.1.1** A user shall be able to register him/herself to the system by providing a valid email address and password.  
 -A valid email address is the one which is in the format of a standard email address and has not already in use by another user.  
@@ -123,6 +127,23 @@ This section describes the meaning of the terms relevant to and used in this app
 **3.1.7.1.** The user shall be able to visualize top n co-occurring word pairs up to 5 words.  
 **3.1.7.1.** The user shall be able to create a word cloud with specified entities, words, or phrases.  
 
+## 3.2 Non-Functional Requirements
+**3.2.1. Performance**  
+**3.2.1.1.** The system should have a flexible structure to scale up with the number of reports and users.
+**3.2.1.2.** The system should perform the tasks as fast as possible.  
 
+**3.2.2. Reliability**  
+The system should be able to produce what is required.  
+The system should be able to reproduce the same numeric results when it is run on the same with same parameters multiple times.  
 
+**3.2.2. Availability**  
+The system should be available as of 2021-01-10.  
+The system should be available to any user any time via a browser.  
+  
+**3.2.2. Usability**  
+The system should have easy, clean, intuitive, and informative user interface.  
+They system should have smooth user experience.  
 
+**3.2.2. Security**  
+The collected data should be encrypted and then saved in database.  
+The system should create a backup of the entire system on daily basis.   
